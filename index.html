@@ -1,75 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PH-Tube</title>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
-    
-    <style>
-      .active {
-        background: #ff1f3d;
-        color: white;
-      }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PH-Tube</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+  <style>
+    .active {
+      background: #ff1f3d;
+      color: white;
+    }
+  </style>
 </head>
+
 <body>
-    <main>
-        <div class="navbar bg-base-100 shadow-sm">
-  <div class="flex-1">
-    <img src="./assets/Logo.png" alt="">
-  </div>
-  <div class="flex gap-2">
-    <input type="text" placeholder="Search" class="input input-bordered w-24 md:w-auto" />
-    <div class="dropdown dropdown-end">
-      <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
-        <div class="w-10 rounded-full">
-          <img
-            alt="Tailwind CSS Navbar component"
-            src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+  <main class="min-h-screen">
+
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="flex-1">
+        <img src="./assets/Logo.png" alt="">
+      </div>
+      <div class="flex gap-2">
+        <input id="search" type="text" placeholder="Search" class="input input-bordered w-24 md:w-auto" />
+        <div class="dropdown dropdown-end">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+            <div class="w-10 rounded-full">
+              <img alt="Tailwind CSS Navbar component"
+                src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</div>
 
-<!-- category start -->
-<div id="category" class="flex justify-center gap-5 mt-10">
- <button id="btn-all" onclick="loadVideos()" class=" active btn">
-          All
-        </button>
-</div>
+    <!-- category start -->
+    <div id="category" class="flex justify-center gap-5 mt-10">
+      <button id="btn-all" onclick="loadVideos()" class=" active btn">
+        All
+      </button>
+    </div>
 
-<!-- video start -->
+    <!-- video start -->
 
-<div id="videos" class="h-max grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 m-10 m">
+    <div id="videos" class="h-max grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 m-10 m">
 
-</div>
+    </div>
+
+    <!-- show Modal -->
+    <dialog id="video_contrainer" class="modal modal-bottom sm:modal-middle">
+      <div class="modal-box max-w-3xl p-0 overflow-hidden">
+
+        <!-- Video Details Injected Here -->
+        <div id="video_deatails"></div>
+
+      </div>
+
+      <form method="dialog" class="modal-backdrop">
+        <button>close</button>
+      </form>
+    </dialog>
 
 
 
 
 
 
+  </main>
 
-    </main>
 
-  
-      <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
-  <aside>
-    <p>
-  Copyright © 
-  <script>
-    document.write(new Date().getFullYear());
-  </script>
-  - All right reserved by Saikat Chakraborty
-</p>
+  <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+    <aside>
+      <p>
+        Copyright ©
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        - All right reserved by Saikat Chakraborty
+      </p>
 
-  </aside>
-</footer>
-    
-    <script src="./scripts/main.js"></script>
+    </aside>
+  </footer>
+
+  <script src="./scripts/main.js"></script>
 </body>
+
 </html>
